@@ -1,0 +1,6 @@
+{
+  "name": "Benz Affiliate",
+  "description": "Exclusive Mercedes Benz new & used cars affiliate marketer and commission manager application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
